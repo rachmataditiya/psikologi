@@ -170,6 +170,26 @@ Pada bagian ini, setiap pasal diperluas hingga memiliki 10 studi kasus. Analisis
    **Jawaban ideal:** Wajib memberi umpan balik.
 10. **Kasus 10:** Peserta ujian kompetensi meminta bocoran soal.  
    **Jawaban ideal:** Penolakan tegas, menjaga integritas ujian.
+11. **Kasus 11:** Mahasiswa praktik mengabaikan supervisi dosen pembimbing.
+   **Jawaban ideal:** Wajib mengikuti supervisi, melanggar bila diabaikan.
+12. **Kasus 12:** Peserta ujian kompetensi menggunakan catatan ilegal.
+   **Jawaban ideal:** Tidak etis, diskualifikasi.
+13. **Kasus 13:** Psikolog salah menafsir hasil tes karena kelelahan.
+   **Jawaban ideal:** Harus jaga kondisi, evaluasi ulang.
+14. **Kasus 14:** Peserta ujian meminta bantuan jawaban dari rekan.
+   **Jawaban ideal:** Melanggar integritas.
+15. **Kasus 15:** Psikolog tidak melaporkan hasil uji kompetensi tepat waktu.
+   **Jawaban ideal:** Wajib tepat waktu.
+16. **Kasus 16:** Mahasiswa ujian membawa alat elektronik tanpa izin.
+   **Jawaban ideal:** Langgar aturan ujian.
+17. **Kasus 17:** Psikolog menandatangani hasil tes tanpa memeriksa.
+   **Jawaban ideal:** Tidak etis.
+18. **Kasus 18:** Uji kompetensi dilakukan tanpa instrumen standar.
+   **Jawaban ideal:** Wajib instrumen baku.
+19. **Kasus 19:** Peserta ujian mengintimidasi pengawas.
+   **Jawaban ideal:** Sanksi keras.
+20. **Kasus 20:** Mahasiswa praktik tidak menjaga kerahasiaan hasil asesmen.
+   **Jawaban ideal:** Melanggar Pasal 42 UU 23/2022.
 
 ### Pasal 14 (Kompetensi Psikolog – UU 23/2022)
 1. **Kasus 1:** Psikolog diminta menandatangani asesmen yang bukan miliknya.  
@@ -192,6 +212,27 @@ Pada bagian ini, setiap pasal diperluas hingga memiliki 10 studi kasus. Analisis
    **Jawaban ideal:** Jaga kualitas, batasi sesuai kapasitas.
 10. **Kasus 10:** Psikolog memberi asesmen online tanpa keamanan data.  
    **Jawaban ideal:** Harus ada perlindungan data sesuai Pasal 42.
+11. **Kasus 11:** Psikolog menerima klien di luar bidangnya demi keuntungan finansial.
+   **Jawaban ideal:** Melanggar kompetensi.
+12. **Kasus 12:** Memberikan asesmen massal tanpa supervisi.
+   **Jawaban ideal:** Tidak etis.
+13. **Kasus 13:** Psikolog tidak mengikuti pelatihan berkala.
+   **Jawaban ideal:** Wajib pengembangan diri.
+14. **Kasus 14:** Praktik tanpa asuransi profesi.
+   **Jawaban ideal:** Berisiko hukum.
+15. **Kasus 15:** Menggunakan alat tes plagiat.
+   **Jawaban ideal:** Tidak etis.
+16. **Kasus 16:** Memberi supervisi tanpa kompetensi.
+   **Jawaban ideal:** Tidak profesional.
+17. **Kasus 17:** Psikolog kelelahan tetap melayani banyak klien.
+   **Jawaban ideal:** Turunkan kualitas, sebaiknya batasi.
+18. **Kasus 18:** Menggunakan diagnosa medis.
+   **Jawaban ideal:** Bukan kewenangan.
+19. **Kasus 19:** Praktik lintas bidang tanpa izin tambahan.
+   **Jawaban ideal:** Melanggar aturan.
+20. **Kasus 20:** Psikolog memberi asesmen online tanpa informed consent.
+   *Jawaban ideal:** Tidak etis.
+
 
 ### Kasus Tambahan Latar Kesehatan
 1. **Kasus 1:** Psikolog tidak berkolaborasi dengan psikiater.  
@@ -214,6 +255,26 @@ Pada bagian ini, setiap pasal diperluas hingga memiliki 10 studi kasus. Analisis
    **Jawaban ideal:** Segera intervensi krisis.
 10. **Kasus 10:** Membocorkan kondisi pasien ke media.  
    **Jawaban ideal:** Sangat tidak etis, melanggar Pasal 42.
+11. **Kasus 11:** Psikolog mengabaikan alergi klien terhadap obat.
+   **Jawaban ideal:** Harus koordinasi dengan dokter.
+12. **Kasus 12:** Memberi terapi kelompok tanpa screening.
+   **Jawaban ideal:** Wajib screening.
+13. **Kasus 13:** Psikolog tidak hadir saat jadwal terapi darurat.
+   **Jawaban ideal:** Tidak etis.
+14. **Kasus 14:** Memberi diagnosa berbeda tiap sesi.
+   **Jawaban ideal:** Tidak konsisten.
+15. **Kasus 15:** Mengabaikan rekomendasi psikiater.
+   **Jawaban ideal:** Wajib kolaborasi.
+16. **Kasus 16:** Memberi terapi yang merugikan fisik klien.
+   **Jawaban ideal:** Tidak etis.
+17. **Kasus 17:** Menggunakan metode belum terbukti.
+   **Jawaban ideal:** Harus evidence-based.
+18. **Kasus 18:** Psikolog membuka data kesehatan ke publik.
+   **Jawaban ideal:** Melanggar kerahasiaan.
+19. **Kasus 19:** Psikolog menunda laporan medis.
+   **Jawaban ideal:** Tidak profesional.
+20. **Kasus 20:** Memberi konseling di ruang terbuka rumah sakit.
+   **Jawaban ideal:** Melanggar privasi.
 
 ### Kasus Tambahan Latar Pendidikan
 1. **Kasus 1:** Guru meminta hasil asesmen dengan label negatif.  
@@ -236,6 +297,27 @@ Pada bagian ini, setiap pasal diperluas hingga memiliki 10 studi kasus. Analisis
    **Jawaban ideal:** Harus beri rekomendasi.
 10. **Kasus 10:** Asesmen dilakukan oleh asisten tanpa supervisi.  
    **Jawaban ideal:** Melanggar kode etik.
+11. **Kasus 11:** Tes dilakukan tanpa adaptasi budaya.
+   **Jawaban ideal:** Tidak etis.
+12. **Kasus 12:** Guru meminta diagnosis resmi dari psikolog sekolah.
+   **Jawaban ideal:** Hanya psikiater boleh memberi diagnosis medis.
+13. **Kasus 13:** Hasil asesmen dipakai untuk bullying.
+   **Jawaban ideal:** Psikolog harus cegah.
+14. **Kasus 14:** Psikolog tidak memberi feedback ke siswa.
+   **Jawaban ideal:** Harus beri umpan balik.
+15. **Kasus 15:** Menggunakan tes online gratis.
+   **Jawaban ideal:** Tidak etis.
+16. **Kasus 16:** Orang tua menolak hasil asesmen.
+   **Jawaban ideal:** Psikolog tetap profesional.
+17. **Kasus 17:** Guru menyebar data hasil tes di grup.
+   **Jawaban ideal:** Langgar privasi.
+18. **Kasus 18:** Psikolog sekolah tidak memiliki STR.
+   **Jawaban ideal:** Tidak legal.
+19. **Kasus 19:** Siswa dipaksa ikut tes meski sakit.
+   **Jawaban ideal:** Tidak manusiawi.
+20. **Kasus 20:** Tes dilakukan massal tanpa instruksi jelas.
+   **Jawaban ideal:** Tidak valid.
+
 
 ### Kasus Tambahan Latar Tempat Kerja
 1. **Kasus 1:** Perusahaan minta manipulasi hasil seleksi.  
@@ -258,6 +340,27 @@ Pada bagian ini, setiap pasal diperluas hingga memiliki 10 studi kasus. Analisis
    **Jawaban ideal:** Harus SOP.
 10. **Kasus 10:** Psikolog tidak melaporkan temuan risiko kesehatan mental.  
    **Jawaban ideal:** Wajib memberi rekomendasi preventif.
+11. **Kasus 11:** Perusahaan minta data psikologis untuk promosi tanpa izin karyawan.
+   **Jawaban ideal:** Tidak etis.
+12. **Kasus 12:** Psikolog diminta ikut menilai kinerja tanpa asesmen.
+   **Jawaban ideal:** Harus berbasis data.
+13. **Kasus 13:** Psikolog industri menerima gratifikasi.
+   **Jawaban ideal:** Tidak etis.
+14. **Kasus 14:** Tes dilakukan tanpa standar internasional.
+   **Jawaban ideal:** Tidak valid.
+15. **Kasus 15:** Psikolog tidak melaporkan risiko burnout.
+   **Jawaban ideal:** Wajib laporan.
+16. **Kasus 16:** Psikolog bekerja tanpa SIPP.
+   **Jawaban ideal:** Melanggar hukum.
+17. **Kasus 17:** Perusahaan menolak rekomendasi psikolog.
+   **Jawaban ideal:** Psikolog tetap tulis laporan.
+18. **Kasus 18:** Hasil tes dipakai untuk diskriminasi gender.
+   **Jawaban ideal:** Tidak etis.
+19. **Kasus 19:** Psikolog mengabaikan aspek budaya pekerja.
+   **Jawaban ideal:** Tidak profesional.
+20. **Kasus 20:** Psikolog memberikan asesmen palsu demi kontrak.
+   **Jawaban ideal:** Tidak etis, sanksi berat.
+
 
 ### Kasus Tambahan Latar Komunitas
 1. **Kasus 1:** Psikolog terjun bencana tanpa briefing.  
@@ -280,6 +383,27 @@ Pada bagian ini, setiap pasal diperluas hingga memiliki 10 studi kasus. Analisis
    **Jawaban ideal:** Melanggar privasi.
 10. **Kasus 10:** Psikolog gagal menindaklanjuti kasus anak jalanan.  
    **Jawaban ideal:** Harus koordinasi dengan lembaga terkait.
+11. **Kasus 11:** Psikolog mengabaikan trauma kolektif pasca bencana.
+   **Jawaban ideal:** Harus intervensi komunitas.
+12. **Kasus 12:** Memberi konseling di tempat umum tanpa privasi.
+   **Jawaban ideal:** Tidak etis.
+13. **Kasus 13:** Psikolog tidak melibatkan tokoh masyarakat.
+   **Jawaban ideal:** Harus kolaborasi.
+14. **Kasus 14:** Memberi rekomendasi tanpa asesmen.
+   **Jawaban ideal:** Tidak profesional.
+15. **Kasus 15:** Psikolog menolak kasus karena beda agama.
+   **Jawaban ideal:** Diskriminasi, tidak etis.
+16. **Kasus 16:** Konseling kelompok tanpa struktur.
+   **Jawaban ideal:** Tidak efektif.
+17. **Kasus 17:** Psikolog gagal melindungi data komunitas.
+   **Jawaban ideal:** Langgar kerahasiaan.
+18. **Kasus 18:** Psikolog menolak bekerja di daerah konflik.
+   **Jawaban ideal:** Boleh menolak jika berisiko, tapi sebaiknya rujuk.
+19. **Kasus 19:** Relawan salah mengaku psikolog.
+   **Jawaban ideal:** Ilegal, harus dilaporkan.
+20. **Kasus 20:** Psikolog tidak mendokumentasikan hasil intervensi komunitas.
+   **Jawaban ideal:** Tidak profesional.
+
 
 ---
 
@@ -318,6 +442,37 @@ Bank soal berikut mencakup lebih dari 40 pertanyaan yang terdistribusi pada empa
 10. **Soal:** Bagaimana prosedur asesmen multikultural pada klien dari latar budaya berbeda?  
    **Jawaban ideal:** Psikolog menyesuaikan alat dan teknik asesmen agar relevan secara budaya, menggunakan interpreter bila perlu, serta menghindari bias kultural.
 
+11. **Soal:** Klien meminta hasil tes lengkap via email biasa tanpa enkripsi. Bagaimana menyikapinya?
+   **Jawaban ideal:** Psikolog wajib menolak, hanya boleh dikirim lewat cara aman sesuai perlindungan data UU 23/2022 Pasal 42.
+
+12. **Soal:** Bagaimana cara asesmen psikologi pada lansia dengan keterbatasan pendengaran?
+   **Jawaban ideal:** Gunakan metode observasi, wawancara dengan keluarga, serta alat non-verbal yang sesuai.
+
+13. **Soal:** Bagaimana menilai validitas hasil tes jika klien tampak tidak termotivasi?
+   **Jawaban ideal:** Catat observasi, pertimbangkan uji ulang, gunakan data tambahan.
+
+14. **Soal:** Jika alat tes belum tersedia dalam bahasa lokal, apa langkah etis?
+   **Jawaban ideal:** Hanya gunakan jika ada adaptasi valid, atau pilih metode lain.
+
+15. **Soal:** Bagaimana menyusun rekomendasi asesmen untuk sekolah inklusi?
+   **Jawaban ideal:** Sertakan rekomendasi dukungan khusus, kolaborasi dengan guru.
+
+16. **Soal:** Klien dewasa meminta tes psikologi untuk perceraian. Apa prosedur etis?
+   **Jawaban ideal:** Pastikan tujuan jelas, jelaskan keterbatasan tes dalam keputusan hukum.
+
+17. **Soal:** Bagaimana asesmen pada anak trauma bencana?
+   **Jawaban ideal:** Observasi bermain, wawancara, instrumen trauma anak.
+
+18. **Soal:** Tes dilakukan di ruangan ramai. Apa dampaknya?
+   **Jawaban ideal:** Mengurangi validitas, wajib lakukan di ruang kondusif.
+
+19. **Soal:** Bagaimana psikolog menghindari bias gender dalam asesmen?
+   **Jawaban ideal:** Gunakan instrumen netral gender, interpretasi kontekstual.
+
+20. **Soal:** Bagaimana cara menilai kesiapan intervensi dari hasil asesmen?
+   **Jawaban ideal:** Evaluasi motivasi, dukungan sosial, kapasitas coping.
+
+
 ### **Intervensi**
 1. **Soal:** Psikolog diminta memberikan hipnoterapi meski tidak punya pelatihan resmi. Apa keputusan yang etis?  
    **Jawaban ideal:** Menolak, menjelaskan alasan kompetensi, dan merujuk ke psikolog bersertifikat. Kode Etik 2010 Pasal 3 melarang praktik di luar kompetensi.
@@ -348,6 +503,36 @@ Bank soal berikut mencakup lebih dari 40 pertanyaan yang terdistribusi pada empa
 
 10. **Soal:** Apa langkah tepat bila intervensi justru memperburuk kondisi klien?  
    **Jawaban ideal:** Segera hentikan, evaluasi ulang, lakukan konsultasi dengan supervisor, dan jika perlu rujuk ke tenaga profesional lain.
+
+11. **Soal:** Bagaimana intervensi pada keluarga dengan konflik perkawinan kronis?
+   **Jawaban ideal:** Terapkan konseling keluarga, mediasi komunikasi, fokus pada pola interaksi.
+
+12. **Soal:** Klien anak menunjukkan perilaku agresif di kelas. Intervensi apa yang sesuai?
+   **Jawaban ideal:** Terapkan CBT anak, pelatihan regulasi emosi, melibatkan guru.
+
+13. **Soal:** Bagaimana menangani klien yang drop-out dari terapi?
+   **Jawaban ideal:** Lakukan follow-up, evaluasi hambatan, tawarkan pendekatan alternatif.
+
+14. **Soal:** Intervensi pada korban kekerasan rumah tangga.
+   **Jawaban ideal:** Fokus pada safety plan, konseling trauma, dukungan sosial.
+
+15. **Soal:** Klien menolak terapi obat dari psikiater. Apa peran psikolog?
+   **Jawaban ideal:** Edukasi, dorong kolaborasi, tapi hormati keputusan.
+
+16. **Soal:** Bagaimana intervensi pada remaja kecanduan gawai?
+   **Jawaban ideal:** CBT perilaku, pelibatan keluarga, manajemen waktu.
+
+17. **Soal:** Intervensi komunitas pasca konflik sosial.
+   **Jawaban ideal:** Psikoedukasi, konseling kelompok, rekonsiliasi budaya.
+
+18. **Soal:** Bagaimana menangani resistensi klien dalam terapi?
+   **Jawaban ideal:** Validasi, gunakan teknik motivational interviewing.
+
+19. **Soal:** Klien menunjukkan transference berlebihan.
+   **Jawaban ideal:** Sadari, gunakan untuk eksplorasi, tetap profesional.
+
+20. **Soal:** Bagaimana intervensi pada pekerja migran dengan trauma?
+   **Jawaban ideal:** Terapi trauma, dukungan komunitas, adaptasi budaya.
 
 ### **Etika & Hukum**
 1. **Soal:** Bagaimana penerapan prinsip kerahasiaan jika data klien diminta oleh pihak ketiga?  
@@ -380,6 +565,36 @@ Bank soal berikut mencakup lebih dari 40 pertanyaan yang terdistribusi pada empa
 10. **Soal:** Bagaimana etika psikolog saat menggunakan media sosial untuk berbagi kasus anonim?  
    **Jawaban ideal:** Harus menghapus semua identitas, fokus pada aspek edukasi, dan memperoleh izin bila memungkinkan.
 
+11. **Soal:** Bagaimana etika menerima klien yang juga teman dekat?
+   **Jawaban ideal:** Konflik peran, sebaiknya rujuk.
+
+12. **Soal:** Psikolog mengiklankan diri dengan klaim berlebihan. Apa risikonya?
+   **Jawaban ideal:** Melanggar etika profesi, menyesatkan publik.
+
+13. **Soal:** Bagaimana etika saat bekerja lintas negara?
+   **Jawaban ideal:** Ikuti aturan lokal dan internasional.
+
+14. **Soal:** Psikolog menggunakan tes gratis dari internet.
+   **Jawaban ideal:** Tidak etis, instrumen harus valid.
+
+15. **Soal:** Bagaimana etika bila diminta testimoni untuk promosi layanan?
+   **Jawaban ideal:** Testimoni klien dilarang karena melanggar privasi.
+
+16. **Soal:** Apa kewajiban melaporkan kasus KDRT?
+   **Jawaban ideal:** Sesuai UU wajib lapor, tetap jaga kerahasiaan.
+
+17. **Soal:** Bagaimana sikap etis terhadap penelitian dengan subjek anak?
+   **Jawaban ideal:** Wajib informed consent orang tua dan assent anak.
+
+18. **Soal:** Bagaimana etika menyimpan data digital klien?
+   **Jawaban ideal:** Gunakan enkripsi, akses terbatas.
+
+19. **Soal:** Psikolog diminta testimoni palsu di pengadilan.
+   **Jawaban ideal:** Tolak, melanggar integritas.
+
+20. **Soal:** Bagaimana etika menulis artikel media populer?
+   **Jawaban ideal:** Gunakan bahasa edukatif, jaga privasi kasus.
+
 ### **Komunikasi & Relasi Profesional**
 1. **Soal:** Bagaimana menyampaikan hasil asesmen yang negatif kepada klien tanpa melukai perasaan?  
    **Jawaban ideal:** Psikolog menggunakan bahasa empatik, menekankan kekuatan klien, lalu menyajikan area pengembangan sebagai peluang, bukan kelemahan.
@@ -410,6 +625,37 @@ Bank soal berikut mencakup lebih dari 40 pertanyaan yang terdistribusi pada empa
 
 10. **Soal:** Bagaimana psikolog menjaga komunikasi profesional ketika bekerja dalam tim multidisiplin?  
    **Jawaban ideal:** Berbagi informasi relevan, menjaga kerahasiaan klien, dan menghargai peran setiap anggota tim.
+
+11. **Soal:** Bagaimana teknik komunikasi saat menghadapi klien dengan kecemasan tinggi?
+   **Jawaban ideal:** Gunakan suara tenang, validasi emosi, teknik grounding.
+
+12. **Soal:** Bagaimana berkomunikasi dengan klien anak autis non-verbal?
+   **Jawaban ideal:** Gunakan visual aid, bahasa tubuh, kolaborasi orang tua.
+
+13. **Soal:** Bagaimana menyikapi keluarga yang terlalu dominan dalam sesi konseling?
+   **Jawaban ideal:** Tegaskan aturan, fokus pada klien utama, fasilitasi keseimbangan.
+
+14. **Soal:** Bagaimana komunikasi efektif saat supervisi mahasiswa praktik?
+   **Jawaban ideal:** Memberikan umpan balik konstruktif, jelas, empatik.
+
+15. **Soal:** Bagaimana cara menolak permintaan klien yang tidak realistis?
+   **Jawaban ideal:** Jelaskan keterbatasan secara profesional, tawarkan alternatif.
+
+16. **Soal:** Apa teknik komunikasi saat menyampaikan hasil penelitian ke publik?
+   **Jawaban ideal:** Gunakan bahasa sederhana, netral, edukatif.
+
+17. **Soal:** Bagaimana menghadapi klien yang diam sepanjang sesi?
+   **Jawaban ideal:** Gunakan pertanyaan terbuka, refleksi, beri ruang aman.
+
+18. **Soal:** Bagaimana komunikasi etis saat kolaborasi dengan psikiater?
+   **Jawaban ideal:** Hanya berbagi informasi relevan, izin klien wajib.
+
+19. **Soal:** Bagaimana berkomunikasi dalam konseling online?
+   **Jawaban ideal:** Pastikan privasi, gunakan platform aman, bahasa jelas.
+
+20. **Soal:** Bagaimana membangun aliansi terapeutik jangka panjang?
+   **Jawaban ideal:** Konsistensi, empati, kepercayaan, evaluasi berkala.
+
 
 ---
 
